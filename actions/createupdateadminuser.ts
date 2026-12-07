@@ -108,6 +108,12 @@ export async function createUpdateAdminUser(_: FormStateCreateUpdateAdminUser, f
                 return { errors: { email: ['This email address is already in use.'] } };
             }
 
+            const activeAdmins = await userRepository.countActiveAdmins();
+            if (userInDb.role === 'ADMIN' && activeAdmins <= 1) {
+                await client.query('ROLLBACK');
+                return { warning: 'Cannot delete the last active admin.' };
+            }
+
             const emailChanged = userInDb.email !== email;
             const hashedPassword = password ? await bcrypt.hash(password, 12) : undefined;
 

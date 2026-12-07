@@ -86,7 +86,7 @@ export async function updateSession() {
         return null;
     };
 
-    const user = await userRepository.findSessionVersion(String(payload.userId));
+    const user = await userRepository.findActiveById(String(payload.userId));
 
     if (!user || user.session_version !== payload.sessionVersion) {
         (await cookies()).delete('sessionAuth');
@@ -99,7 +99,7 @@ export async function updateSession() {
 
         const newToken = await new SignJWT({
             userId: payload.userId,
-            role: payload.role,
+            role: user.role,
             sessionVersion: payload.sessionVersion,
             iat: payload.iat
         })
@@ -118,7 +118,7 @@ export async function updateSession() {
     };
     return {
         userId: payload.userId,
-        role: payload.role as UserRole,
+        role: user.role as UserRole,
         mustChangePassword: user.must_change_password
     };
 }

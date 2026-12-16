@@ -1,10 +1,10 @@
-import { getUser } from '@/lib/dal';
+import { getUser } from '@/app/lib/dal';
 import { redirect } from 'next/navigation';
 import VerifyEmailClient from './verify-email-client';
-import { getCsrfToken } from '@/lib/csrf';
+import { getCsrfToken } from '@/app/lib/csrf';
 import { Metadata } from 'next';
 import { Suspense } from 'react';
-import { LoadingSettingsVerifyEmail } from '@/components/loadings/loading-settings-verify-email';
+import { LoadingSettingsVerifyEmail } from '@/app/components/loadings/loading-settings-verify-email';
 
 export const generateMetadata = async (): Promise<Metadata> => {
     return { title: 'Verify Email of User' };

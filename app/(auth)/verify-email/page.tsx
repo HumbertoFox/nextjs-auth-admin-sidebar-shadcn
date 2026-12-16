@@ -1,8 +1,8 @@
 import { Suspense } from 'react';
 import VerifyEmailClient from './verify-email-client';
-import { LoadingVerifyEmail } from '@/components/loadings/loading-verify-email';
+import { LoadingVerifyEmail } from '@/app/components/loadings/loading-verify-email';
 import { Metadata } from 'next';
-import { getCsrfToken } from '@/lib/csrf';
+import { getCsrfToken } from '@/app/lib/csrf';
 
 export const generateMetadata = async (): Promise<Metadata> => {
     return { title: 'Verify E-mail' };

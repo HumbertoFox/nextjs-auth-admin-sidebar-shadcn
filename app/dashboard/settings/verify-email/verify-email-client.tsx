@@ -3,13 +3,13 @@
 import { LoaderCircle } from 'lucide-react';
 import { startTransition, useActionState, useEffect } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { handleEmailVerification } from '@/actions/handleemailverification';
-import { emailVerifiedChecked } from '@/actions/emailverified';
-import { CsrfTokenProps } from '@/types';
-import { Button } from '@/components/ui/button';
-import { TextLink } from '@/components/text-link';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
+import { handleEmailVerification } from '@/app/actions/handleemailverification';
+import { emailVerifiedChecked } from '@/app/actions/emailverified';
+import { CsrfTokenProps } from '@/app/types';
+import { Button } from '@/app/components/ui/button';
+import { TextLink } from '@/app/components/text-link';
+import { Input } from '@/app/components/ui/input';
+import { Label } from '@/app/components/ui/label';
 
 export default function VerifyEmailSettingsClient({ csrfToken }: CsrfTokenProps) {
     const searchParams = useSearchParams();

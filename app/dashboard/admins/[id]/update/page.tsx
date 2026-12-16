@@ -1,8 +1,8 @@
-import { DashboardSidebarHeader } from '@/components/dashboard-sidebar-header';
-import RegisterUpdateUserForm from '@/components/form-register-user';
-import { LoadingRegister } from '@/components/loadings/loading-register';
-import { getCsrfToken } from '@/lib/csrf';
-import { userRepository } from '@/lib/userrepositorys';
+import { DashboardSidebarHeader } from '@/app/components/dashboard-sidebar-header';
+import RegisterUpdateUserForm from '@/app/components/form-register-user';
+import { LoadingRegister } from '@/app/components/loadings/loading-register';
+import { getCsrfToken } from '@/app/lib/csrf';
+import { userRepository } from '@/app/lib/userrepositorys';
 import { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 import { Suspense } from 'react';

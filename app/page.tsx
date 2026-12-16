@@ -1,8 +1,8 @@
-import HomeMainComponent from '@/components/home-main';
-import { buttonVariants } from '@/components/ui/button';
-import { adminRepository } from '@/lib/adminrepository';
-import { getSession } from '@/lib/session';
-import { cn } from '@/lib/utils';
+import HomeMainComponent from '@/app/components/home-main';
+import { buttonVariants } from '@/app/components/ui/button';
+import { adminRepository } from '@/app/lib/adminrepository';
+import { getSession } from '@/app/lib/session';
+import { cn } from '@/app/lib/utils';
 import Link from 'next/link';
 
 export default async function HomePage() {

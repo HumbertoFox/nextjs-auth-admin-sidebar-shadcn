@@ -1,10 +1,10 @@
-import { getUser } from '@/lib/dal';
+import { getUser } from '@/app/lib/dal';
 import ProfilePageClient from './profile-client';
-import { UserProfilePageProps } from '@/types';
+import { UserProfilePageProps } from '@/app/types';
 import { Metadata } from 'next';
-import { LoadingProfile } from '@/components/loadings/loading-profile';
+import { LoadingProfile } from '@/app/components/loadings/loading-profile';
 import { Suspense } from 'react';
-import { getCsrfToken } from '@/lib/csrf';
+import { getCsrfToken } from '@/app/lib/csrf';
 
 export const generateMetadata = async (): Promise<Metadata> => {
     return { title: 'Profile of User' };

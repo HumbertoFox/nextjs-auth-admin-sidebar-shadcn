@@ -1,7 +1,7 @@
-import DashboardSidebar from '@/components/dashboard-sidebar';
-import { SidebarInset, SidebarProvider, } from '@/components/ui/sidebar';
-import { getUser } from '@/lib/dal';
-import { ProfileForm, UserDetailsProps, UserRole } from '@/types';
+import DashboardSidebar from '@/app/components/dashboard-sidebar';
+import { SidebarInset, SidebarProvider, } from '@/app/components/ui/sidebar';
+import { getUser } from '@/app/lib/dal';
+import { ProfileForm, UserDetailsProps, UserRole } from '@/app/types';
 
 export default async function DashboardLayout({ children }: Readonly<{ children: React.ReactNode; }>) {
     const user = await getUser() as UserDetailsProps;

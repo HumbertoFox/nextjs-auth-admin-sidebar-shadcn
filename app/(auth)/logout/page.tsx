@@ -1,8 +1,8 @@
 'use client';
 
-import { LoadingLogin } from '@/components/loadings/loading-login';
+import { LoadingLogin } from '@/app/components/loadings/loading-login';
 import { useRouter } from 'next/navigation';
-import { deleteSession } from '@/actions/logoutuser';
+import { deleteSession } from '@/app/actions/logoutuser';
 import { useEffect } from 'react';
 
 export default function Logout() {

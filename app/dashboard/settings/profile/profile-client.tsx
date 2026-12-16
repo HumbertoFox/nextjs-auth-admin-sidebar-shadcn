@@ -1,17 +1,17 @@
 'use client';
 
 import { ChangeEvent, startTransition, useActionState, useEffect, useState } from 'react';
-import DeleteUser from '@/components/delete-user';
-import { InputError } from '@/components/input-error';
-import { Button, buttonVariants } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
-import { updateUser } from '@/actions/updateuser';
-import { emailVerifiedChecked } from '@/actions/emailverified';
+import DeleteUser from '@/app/components/delete-user';
+import { InputError } from '@/app/components/input-error';
+import { Button, buttonVariants } from '@/app/components/ui/button';
+import { Input } from '@/app/components/ui/input';
+import { Label } from '@/app/components/ui/label';
+import { updateUser } from '@/app/actions/updateuser';
+import { emailVerifiedChecked } from '@/app/actions/emailverified';
 import Image from 'next/image';
-import { handleImageChange } from '@/lib/handleimagechange';
-import { ProfileForm, ProfileFormClientProps } from '@/types';
-import { cn } from '@/lib/utils';
+import { handleImageChange } from '@/app/lib/handleimagechange';
+import { ProfileForm, ProfileFormClientProps } from '@/app/types';
+import { cn } from '@/app/lib/utils';
 
 const providers: Record<string, { name: string; url: string }> = {
     'gmail.com': { name: 'Gmail', url: 'https://mail.google.com' },

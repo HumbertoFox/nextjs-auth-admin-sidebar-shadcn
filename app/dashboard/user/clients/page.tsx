@@ -1,15 +1,15 @@
-import { DashboardSidebarHeader } from '@/components/dashboard-sidebar-header';
-import { Pagination, PaginationContent, PaginationItem, PaginationLink, PaginationNext, PaginationPrevious } from '@/components/ui/pagination';
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { getCsrfToken } from '@/lib/csrf';
-import getVisiblePagination from '@/lib/getvisiblepagination';
-import { userRepository } from '@/lib/userrepositorys';
+import { DashboardSidebarHeader } from '@/app/components/dashboard-sidebar-header';
+import { Pagination, PaginationContent, PaginationItem, PaginationLink, PaginationNext, PaginationPrevious } from '@/app/components/ui/pagination';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/app/components/ui/table';
+import { getCsrfToken } from '@/app/lib/csrf';
+import getVisiblePagination from '@/app/lib/getvisiblepagination';
+import { userRepository } from '@/app/lib/userrepositorys';
 import { Metadata } from 'next';
-import { UserActionButtons } from '@/components/user-action-buttons';
+import { UserActionButtons } from '@/app/components/user-action-buttons';
 import Image from 'next/image';
-import { getInitials } from '@/lib/get-initials';
+import { getInitials } from '@/app/lib/get-initials';
 import { ClockAlert, ClockCheck } from 'lucide-react';
-import { getUser } from '@/lib/dal';
+import { getUser } from '@/app/lib/dal';
 import { redirect } from 'next/navigation';
 
 export const generateMetadata = async (): Promise<Metadata> => {

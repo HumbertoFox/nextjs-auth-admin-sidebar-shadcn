@@ -2,18 +2,18 @@
 
 import { Eye, EyeClosed, LoaderCircle } from 'lucide-react';
 import { ChangeEvent, useActionState, useState } from 'react';
-import { InputError } from '@/components/input-error';
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
-import { createAdmin } from '@/actions/createadmin';
-import { TextLink } from '@/components/text-link';
-import { handleImageChange } from '@/lib/handleimagechange';
+import { InputError } from '@/app/components/input-error';
+import { Button } from '@/app/components/ui/button';
+import { Input } from '@/app/components/ui/input';
+import { Label } from '@/app/components/ui/label';
+import { createAdmin } from '@/app/actions/createadmin';
+import { TextLink } from '@/app/components/text-link';
+import { handleImageChange } from '@/app/lib/handleimagechange';
 import Image from 'next/image';
-import { PasswordChecklist } from '@/components/password-checklist';
+import { PasswordChecklist } from '@/app/components/password-checklist';
 import Link from 'next/link';
-import AppLogoIconSvg from '@/components/app-logo-icon-svg';
-import { RegisterFormProps } from '@/types';
+import AppLogoIconSvg from '@/app/components/app-logo-icon-svg';
+import { RegisterFormProps } from '@/app/types';
 
 export default function RegisterAdminClient({ TitleIntl, csrfToken }: { TitleIntl: string; csrfToken?: string; }) {
     const [state, action, pending] = useActionState(createAdmin, undefined);

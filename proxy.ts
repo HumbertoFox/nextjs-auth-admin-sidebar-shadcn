@@ -1,8 +1,8 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
-import { updateSession } from '@/lib/session';
+import { updateSession } from '@/app/lib/session';
 import { randomUUID } from 'crypto';
-import { CSRF_COOKIE_NAME } from './types';
+import { CSRF_COOKIE_NAME } from './app/types';
 
 export default async function proxy(req: NextRequest) {
   const path = req.nextUrl.pathname;

@@ -1,9 +1,9 @@
 import { Suspense } from 'react';
 import { Metadata } from 'next';
 import { LoginClient } from './login-client';
-import { LoadingLogin } from '@/components/loadings/loading-login';
-import { getCsrfToken } from '@/lib/csrf';
-import { adminRepository } from '@/lib/adminrepository';
+import { LoadingLogin } from '@/app/components/loadings/loading-login';
+import { getCsrfToken } from '@/app/lib/csrf';
+import { adminRepository } from '@/app/lib/adminrepository';
 import { redirect } from 'next/navigation';
 
 export const generateMetadata = async (): Promise<Metadata> => {

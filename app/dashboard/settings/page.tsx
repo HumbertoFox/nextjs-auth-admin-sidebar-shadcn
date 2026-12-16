@@ -1,8 +1,8 @@
-import { getUser } from '@/lib/dal';
+import { getUser } from '@/app/lib/dal';
 import SettingsPageClient from './settings-client';
-import { UserDetailsProps } from '@/types';
+import { UserDetailsProps } from '@/app/types';
 import { Metadata } from 'next';
-import { LoadingSettings } from '@/components/loadings/loading-settings';
+import { LoadingSettings } from '@/app/components/loadings/loading-settings';
 import { Suspense } from 'react';
 
 export const generateMetadata = async (): Promise<Metadata> => {

@@ -2,8 +2,8 @@
 
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
-import { cn } from '@/lib/utils';
-import { SidebarNavItemProps } from '@/types';
+import { cn } from '@/app/lib/utils';
+import { SidebarNavItemProps } from '@/app/types';
 
 const sidebarNavItems: SidebarNavItemProps[] = [
     { text: 'Settings', href: '/dashboard/settings' },

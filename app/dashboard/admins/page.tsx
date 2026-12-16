@@ -1,13 +1,13 @@
-import { DashboardSidebarHeader } from '@/components/dashboard-sidebar-header';
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { getCsrfToken } from '@/lib/csrf';
-import { getUser } from '@/lib/dal';
-import { userRepository } from '@/lib/userrepositorys';
-import { UserDetailsProps } from '@/types';
+import { DashboardSidebarHeader } from '@/app/components/dashboard-sidebar-header';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/app/components/ui/table';
+import { getCsrfToken } from '@/app/lib/csrf';
+import { getUser } from '@/app/lib/dal';
+import { userRepository } from '@/app/lib/userrepositorys';
+import { UserDetailsProps } from '@/app/types';
 import { Metadata } from 'next';
-import { AdminActionButtons } from '@/components/admin-action-buttons';
+import { AdminActionButtons } from '@/app/components/admin-action-buttons';
 import Image from 'next/image';
-import { getInitials } from '@/lib/get-initials';
+import { getInitials } from '@/app/lib/get-initials';
 import { ClockAlert, ClockCheck } from 'lucide-react';
 
 export const generateMetadata = async (): Promise<Metadata> => {

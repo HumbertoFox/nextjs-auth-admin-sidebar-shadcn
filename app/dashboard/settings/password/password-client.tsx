@@ -1,14 +1,14 @@
 'use client';
 
-import { InputError } from '@/components/input-error';
+import { InputError } from '@/app/components/input-error';
 import { useActionState, useEffect, useRef, useState } from 'react';
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
+import { Button } from '@/app/components/ui/button';
+import { Input } from '@/app/components/ui/input';
+import { Label } from '@/app/components/ui/label';
 import { Eye, EyeClosed, LoaderCircle } from 'lucide-react';
-import { updatePassword } from '@/actions/updatepassword';
-import { PasswordChecklist } from '@/components/password-checklist';
-import { UpdatePassuardProps } from '@/types';
+import { updatePassword } from '@/app/actions/updatepassword';
+import { PasswordChecklist } from '@/app/components/password-checklist';
+import { UpdatePassuardProps } from '@/app/types';
 
 export default function PasswordPageClient({ csrfToken, title }: UpdatePassuardProps) {
     const formRef = useRef<HTMLFormElement>(null);

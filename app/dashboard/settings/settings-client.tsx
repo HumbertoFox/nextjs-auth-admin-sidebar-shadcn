@@ -1,9 +1,9 @@
 'use client';
 
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { useInitials } from '@/hooks/use-initials';
-import { formatDate } from '@/lib/dataformats';
-import { UserSettingsClientProps } from '@/types';
+import { Avatar, AvatarFallback, AvatarImage } from '@/app/components/ui/avatar';
+import { useInitials } from '@/app/hooks/use-initials';
+import { formatDate } from '@/app/lib/dataformats';
+import { UserSettingsClientProps } from '@/app/types';
 import { BadgeAlert, BadgeCheck } from 'lucide-react';
 
 export default function SettingsPageClient({ user }: UserSettingsClientProps) {

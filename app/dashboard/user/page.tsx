@@ -1,6 +1,6 @@
-import { DashboardSidebarHeader } from '@/components/dashboard-sidebar-header';
-import { getUser } from '@/lib/dal';
-import { UserDetailsProps, UserRolesZod } from '@/types';
+import { DashboardSidebarHeader } from '@/app/components/dashboard-sidebar-header';
+import { getUser } from '@/app/lib/dal';
+import { UserDetailsProps, UserRolesZod } from '@/app/types';
 import { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 

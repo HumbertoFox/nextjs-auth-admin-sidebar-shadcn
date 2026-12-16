@@ -1,10 +1,10 @@
-import { DashboardSidebarHeader } from '@/components/dashboard-sidebar-header';
+import { DashboardSidebarHeader } from '@/app/components/dashboard-sidebar-header';
 import { Metadata } from 'next';
-import RegisterUser from '@/components/form-register-user';
+import RegisterUser from '@/app/components/form-register-user';
 import { Suspense } from 'react';
-import { LoadingRegister } from '@/components/loadings/loading-register';
-import { getCsrfToken } from '@/lib/csrf';
-import { getUser } from '@/lib/dal';
+import { LoadingRegister } from '@/app/components/loadings/loading-register';
+import { getCsrfToken } from '@/app/lib/csrf';
+import { getUser } from '@/app/lib/dal';
 import { redirect } from 'next/navigation';
 
 export const generateMetadata = async (): Promise<Metadata> => {

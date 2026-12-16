@@ -2,17 +2,17 @@
 
 import { Eye, EyeClosed, LoaderCircle } from 'lucide-react';
 import { useActionState, useEffect, useState, useRef } from 'react';
-import { InputError } from '@/components/input-error';
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
+import { InputError } from '@/app/components/input-error';
+import { Button } from '@/app/components/ui/button';
+import { Input } from '@/app/components/ui/input';
+import { Label } from '@/app/components/ui/label';
 import { useSearchParams } from 'next/navigation';
-import { resetPassword } from '@/actions/resetpassword';
-import { CsrfTokenProps } from '@/types';
-import { TextLink } from '@/components/text-link';
-import { PasswordChecklist } from '@/components/password-checklist';
+import { resetPassword } from '@/app/actions/resetpassword';
+import { CsrfTokenProps } from '@/app/types';
+import { TextLink } from '@/app/components/text-link';
+import { PasswordChecklist } from '@/app/components/password-checklist';
 import Link from 'next/link';
-import AppLogoIconSvg from '@/components/app-logo-icon-svg';
+import AppLogoIconSvg from '@/app/components/app-logo-icon-svg';
 
 export default function ResetPasswordClient({ csrfToken }: CsrfTokenProps) {
     const searchParams = useSearchParams();
